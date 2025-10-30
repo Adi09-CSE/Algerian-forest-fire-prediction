@@ -166,7 +166,7 @@ The project includes comprehensive visualizations:
 
    📧 Contact
 
-  Your Name    
+    Abu Taher  
 - LinkedIn: https://www.linkedin.com/in/abu-taher-adi-/
 - Email: abutaher643309@gmail.com
 - Kaggle: https://www.kaggle.com/adicse09
